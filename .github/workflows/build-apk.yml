@@ -28,7 +28,7 @@ jobs:
         run: |
           npm install --legacy-peer-deps
           npm run build
-          npx cap sync android || true
+          npx cap sync android
 
       - name: Gradle izinlerini ayarla
         run: chmod +x android/gradlew
